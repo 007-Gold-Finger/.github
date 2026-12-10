@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">goldfinger</title>
+  <desc id="desc">A midnight blue banner with a purple data grid and the Goldfinger wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101324"/>
+      <stop offset="1" stop-color="#171a32"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8078ff"/>
+      <stop offset="1" stop-color="#5149ef"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#625bff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#625bff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="2.2" fill="#7176ad" opacity=".34"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="390" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="390" fill="url(#bg)"/>
+    <circle cx="948" cy="192" r="310" fill="url(#halo)"/>
+    <rect x="745" y="38" width="415" height="310" fill="url(#dots)" opacity=".85"/>
+
+    <path d="M768 290 C817 290 822 250 866 250 S910 205 951 205 S1000 149 1047 149 S1094 105 1142 105" fill="none" stroke="#5e59cb" stroke-width="2" opacity=".75"/>
+    <path d="M768 290 C817 290 822 250 866 250 S910 205 951 205 S1000 149 1047 149 S1094 105 1142 105" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 55 1 58 1 60 1 66 1 50 1 50"/>
+    <g fill="url(#glow)">
+      <circle cx="798" cy="277" r="5"/>
+      <circle cx="865" cy="250" r="7"/>
+      <circle cx="951" cy="205" r="5"/>
+      <circle cx="1047" cy="149" r="8"/>
+      <circle cx="1142" cy="105" r="5"/>
+      <circle cx="916" cy="77" r="4"/>
+      <circle cx="1105" cy="298" r="5"/>
+    </g>
+
+    <rect x="62" y="51" width="8" height="8" rx="2" fill="#7770ff"/>
+    <text x="83" y="59" fill="#aeb3d0" font-size="13" letter-spacing="3" font-family="Arial, Helvetica, sans-serif" font-weight="700">TEAM 007 / DIGITAL AUDIT</text>
+
+    <text x="58" y="218" fill="#ffffff" font-size="112" letter-spacing="-9" font-family="Arial, Helvetica, sans-serif" font-weight="800">goldfinger</text>
+    <circle cx="484" cy="114" r="9" fill="#7972ff"/>
+    <text x="64" y="273" fill="#cbd0e9" font-size="20" letter-spacing=".4" font-family="Arial, Helvetica, sans-serif">From transactions to trusted decisions.</text>
+
+    <line x1="64" y1="319" x2="678" y2="319" stroke="#424766" stroke-width="1"/>
+    <text x="64" y="347" fill="#858caa" font-size="12" letter-spacing="2.2" font-family="Arial, Helvetica, sans-serif" font-weight="700">DETECT THE SIGNAL</text>
+    <circle cx="281" cy="343" r="2" fill="#7770ff"/>
+    <text x="302" y="347" fill="#858caa" font-size="12" letter-spacing="2.2" font-family="Arial, Helvetica, sans-serif" font-weight="700">EXPLAIN THE WHY</text>
+    <circle cx="501" cy="343" r="2" fill="#7770ff"/>
+    <text x="523" y="347" fill="#858caa" font-size="12" letter-spacing="2.2" font-family="Arial, Helvetica, sans-serif" font-weight="700">DECIDE WITH CARE</text>
+  </g>
+</svg>
