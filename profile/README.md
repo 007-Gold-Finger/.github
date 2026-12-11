@@ -67,6 +67,16 @@ flowchart LR
 | **[Goldfinger_BE](https://github.com/007-Gold-Finger/Goldfinger_BE)** | Java 21, Spring Boot | 인증과 권한, 판정 및 소명 API, Slack 연동, 서비스 연결 |
 | **[Goldfinger_AI](https://github.com/007-Gold-Finger/Goldfinger_AI)** | Python, FastAPI | 데이터 정제, 룰 엔진, 증빙 분석, 신규 패턴 탐색 |
 
+<br />
+
+## Team operations
+
+| Platform | 팀에서 하는 일 |
+| :--- | :--- |
+| [Goldfinger Deploy](https://github.com/007-Gold-Finger/Goldfinger_Deploy) | 서비스별 배포 버전과 준비 상태를 확인하고, 빌드·배포 실행 기록을 살펴봅니다. |
+| [DB_Check](https://github.com/007-Gold-Finger/DB_Check) | S3·EFS에서 업로드한 파일을 찾고, RDS에서 거래가 예상대로 적재됐는지 확인합니다. |
+| [Goldfinger Delivery Ops](https://github.com/007-Gold-Finger/goldfinger-delivery-ops) | PM이 버전별 QA 결과와 운영 지표를 검토하고 납품 승인·보류 사유를 기록합니다. |
+
 <div align="center">
 
   <p>
